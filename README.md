@@ -6,7 +6,7 @@ RDS. It does not use GNU Radio, and it only receives.
 
 ![The receiver on 91.0 MHz](docs/measured.jpg)
 
-*Live reception of 91.0 MHz in Patras: Pluto+ with a telescopic whip on RX1. The
+*Live reception of 91.0 MHz in Greece: Pluto+ with a telescopic whip on RX1. The
 RDS clock (23 Dec 2026 21:58) matches the laptop clock.*
 
 ## Quick start
@@ -81,7 +81,7 @@ arithmetic with ideal signals. Real stations and multipath will be worse.
 
 ## Measured performance
 
-Indoor reception in Patras on 23 December 2026, with a telescopic whip on RX1
+Indoor reception in Greece on 23 December 2026, with a telescopic whip on RX1
 beside the laptop.
 
 | Station | Level | Stereo pilot | RDS |
